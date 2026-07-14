@@ -1,0 +1,8 @@
+{
+  "name": "wrightcapbot-telefonanlage",
+  "version": "1.0.0",
+  "description": "Telefonanlage \u00e2\u20ac\u201d Telefonie-Integration",
+  "type": "extension",
+  "min_version": "1.0.0",
+  "repository": "https://github.com/jarvix-code/wrightcapbot-telefonanlage"
+}
